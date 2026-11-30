@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="../mini project web fundamentals/style.css">
+</head>
+
+<body>
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#how">How to use</a>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <div class="inner reveal">
+      <h1>BMI Calculator</h1>
+      <p>
+        BMI stands for Body Mass Index. It is a quick and easy way to check
+        if your weight is healthy for your height.
+      </p>
+      <a class="start-btn" href="#calculator">Get started</a>
+
+      <div class="facts">
+        <div class="fact">Takes 10 seconds</div>
+        <div class="fact">Nothing is saved</div>
+        <div class="fact">kg or lb</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculator -->
+  <section id="calculator">
+    <div class="inner reveal">
+      <h2>Calculate your BMI</h2>
+      <div class="box">
+
+        <div class="switch">
+          <button id="metricBtn" class="on" onclick="setUnit('metric')">Metric</button>
+          <button id="imperialBtn" onclick="setUnit('imperial')">Imperial</button>
+        </div>
+
+        <label for="weight" id="weightLabel">Weight (kg)</label>
+        <input type="number" id="weight" placeholder="e.g. 65">
+
+        <label for="height" id="heightLabel">Height (cm)</label>
+        <input type="number" id="height" placeholder="e.g. 170">
+
+        <button onclick="calculateBMI()">Calculate</button>
+
+        <div id="result">
+          <div id="bmiNumber"></div>
+          <div id="bmiCategory"></div>
+          <p id="bmiTip"></p>
+
+          <div class="gauge">
+            <div id="marker"></div>
+          </div>
+          <div class="gauge-labels">
+            <span>Under</span>
+            <span>Normal</span>
+            <span>Over</span>
+            <span>Obese</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+  <section id="how">
+    <div class="inner">
+      <h2 class="reveal">How to use it</h2>
+
+      <div class="steps reveal">
+        <div class="step">
+          <b>1</b>
+          <p>Pick metric or imperial units.</p>
+        </div>
+        <div class="step">
+          <b>2</b>
+          <p>Enter your weight and your height.</p>
+        </div>
+        <div class="step">
+          <b>3</b>
+          <p>Press Calculate (or hit Enter).</p>
+        </div>
+        <div class="step">
+          <b>4</b>
+          <p>See where the marker lands on the bar.</p>
+        </div>
+      </div>
+
+      <p class="formula reveal">BMI = weight (kg) ÷ height (m) ÷ height (m)</p>
+
+      <table class="reveal">
+        <tr>
+          <th>BMI</th>
+          <th>Category</th>
+        </tr>
+        <tr>
+          <td>Below 18.5</td>
+          <td>Underweight</td>
+        </tr>
+        <tr>
+          <td>18.5 to 24.9</td>
+          <td>Normal</td>
+        </tr>
+        <tr>
+          <td>25 to 29.9</td>
+          <td>Overweight</td>
+        </tr>
+        <tr>
+          <td>30 and above</td>
+          <td>Obese</td>
+        </tr>
+      </table>
+
+      <p class="note reveal">BMI is only a general guide. For health advice, talk to a doctor.</p>
+    </div>
+  </section>
+
+  <footer>Made with care</footer>
+
+  <script src="../mini project web fundamentals/script.js"></script>
+</body>
+</html>
